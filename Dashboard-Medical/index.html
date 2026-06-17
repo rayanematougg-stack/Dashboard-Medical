@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urgences Médicales</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="login.html">Connexion</a></li>
+            <li><a href="register.html">Inscription</a></li>
+            <li><a href="stats.html">Statistique</a></li>
+            <li><a href="team.html">Equipe</a></li>
+            <li><a href="sources.html">Sources</a></li>
+            <li><a href="login-admin.html">Admin</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h1>Dashboard Urgences Médicales</h1>
+        <div class="cards">
+            <div class="card">
+                <h3>Lits disponibles</h3>
+                <p class="number" id="lits">15</p>
+            </div>
+            <div class="card">
+                <h3>Temps d'attente</h3>
+                <p class="number" id="attente">12</p>
+                <p>minutes</p>
+            </div>
+            <div class="card">
+                <h3>Patients en attente</h3>
+                <p class="number" id="patients">8</p>
+            </div>
+            <div class="card">
+                <h3>Interventions</h3>
+                <p class="number" id="interventions">32</p>
+                <p>dernieres 24h</p>
+
+            </div>
+        </div>
+        <div class="alertes">
+            <h2>Alertes</h2>
+            <ul>
+                <li>Service pédiatre saturé</li>
+                <li>Stock de sang faible</li>
+                <li>2 ambulances en panne</li>
+            </ul>
+            <div class="admissions">
+            <h2>Dernières admissions</h2>
+            <table>
+    <thead>
+        <tr><th>Heure</th><th>Patient</th><th>Motif</th></tr>
+    </thead>
+    <tbody id="admissionsTable">
+        <!-- Les admissions sont chargées dynamiquement par JS -->
+    </tbody>
+</table>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 - Projet Urgences Médicales</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

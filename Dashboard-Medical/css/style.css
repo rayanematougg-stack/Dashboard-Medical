@@ -1,0 +1,371 @@
+/* =========================================================
+   Projet Urgences Médicales — Feuille de style
+   ========================================================= */
+
+/* ---------- Réinitialisation de base ---------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #2c3e50;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ---------- Barre de navigation ---------- */
+nav {
+    background-color: #c02b2b;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    padding: 0.5rem;
+}
+
+nav li {
+    margin: 0.25rem 0.5rem;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ---------- Contenu principal ---------- */
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+h1 {
+    color: #c02b2b;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid #c02b2b;
+    padding-bottom: 0.5rem;
+}
+
+h2 {
+    color: #34495e;
+    font-size: 1.4rem;
+    margin: 1.5rem 0 1rem;
+}
+
+h3 {
+    color: #2c3e50;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+/* ---------- Cartes du tableau de bord (index) ---------- */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.card {
+    background-color: #ffffff;
+    border-left: 5px solid #c0392b;
+    border-radius: 8px;
+    padding: 1.25rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.card .number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #c0392b;
+    margin: 0.5rem 0;
+}
+
+.card p {
+    color: #7f8c8d;
+    font-size: 0.9rem;
+}
+
+/* ---------- Bloc d'alertes ---------- */
+.alertes {
+    background-color: #fff5f5;
+    border: 1px solid #f5b7b1;
+    border-radius: 8px;
+    padding: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.alertes h2 {
+    color: #c0392b;
+    margin-top: 0;
+}
+
+.alertes ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.alertes li {
+    padding: 0.5rem 0 0.5rem 1.5rem;
+    position: relative;
+    border-bottom: 1px dashed #f5b7b1;
+}
+
+.alertes li:last-child {
+    border-bottom: none;
+}
+
+.alertes li::before {
+    content: "⚠";
+    position: absolute;
+    left: 0;
+    color: #c0392b;
+    font-weight: bold;
+}
+
+/* ---------- Section admissions ---------- */
+.admissions {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 1.25rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    margin-top: 1.5rem;
+}
+
+/* ---------- Tableaux ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    margin-bottom: 1.5rem;
+}
+
+th {
+    background-color: #34495e;
+    color: #ffffff;
+    text-align: left;
+    padding: 0.75rem 1rem;
+    font-weight: 600;
+}
+
+td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #ecf0f1;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:nth-child(even) td {
+    background-color: #f8f9fa;
+}
+
+tr:hover td {
+    background-color: #fdecea;
+}
+
+.stats-table td:first-child {
+    font-weight: 600;
+}
+
+/* ---------- Formulaires (login / register) ---------- */
+form {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    max-width: 420px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    font-weight: 600;
+    margin-top: 1rem;
+    margin-bottom: 0.35rem;
+    color: #34495e;
+}
+
+form input {
+    padding: 0.65rem 0.75rem;
+    border: 1px solid #bdc3c7;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #c0392b;
+    box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.15);
+}
+
+form button {
+    margin-top: 1.5rem;
+    padding: 0.75rem;
+    background-color: #c0392b;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+form button:hover {
+    background-color: #a93226;
+}
+
+#message {
+    max-width: 420px;
+    margin: 1rem auto 0;
+    text-align: center;
+    padding: 0.75rem;
+    border-radius: 4px;
+    font-weight: 600;
+    min-height: 1rem;
+}
+
+#message.success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+#message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* ---------- Page Équipe ---------- */
+.team {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.doctor {
+    background-color: #ffffff;
+    border-top: 4px solid #2980b9;
+    border-radius: 8px;
+    padding: 1.25rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.doctor:hover {
+    transform: translateY(-3px);
+}
+
+.doctor h3 {
+    color: #2980b9;
+    margin-bottom: 0.5rem;
+}
+
+.doctor p {
+    color: #7f8c8d;
+    font-size: 0.95rem;
+    margin: 0.25rem 0;
+}
+
+/* ---------- Page Sources ---------- */
+blockquote {
+    background-color: #ffffff;
+    border-left: 5px solid #2980b9;
+    border-radius: 0 8px 8px 0;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    font-style: italic;
+    color: #34495e;
+}
+
+blockquote footer {
+    margin-top: 0.75rem;
+    font-style: normal;
+    font-size: 0.9rem;
+    color: #7f8c8d;
+    background: none;
+    padding: 0;
+    text-align: left;
+}
+
+blockquote footer::before {
+    content: "— ";
+}
+
+/* ---------- Pied de page ---------- */
+body > footer,
+main + footer {
+    background-color: #34495e;
+    color: #ecf0f1;
+    text-align: center;
+    padding: 1rem;
+    margin-top: auto;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    main {
+        padding: 0 1rem;
+        margin: 1rem auto;
+    }
+
+    form {
+        padding: 1.5rem;
+    }
+}
